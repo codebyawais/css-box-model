@@ -1,0 +1,104 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.box1{
+    background-color: aqua;
+}
+.box2{
+    background-color: #fff ;
+
+}
+.box3{
+    background-color: gainsboro;
+}
+.box4{
+    background-color: red;
+}
+
+
+
+
+.box{
+    height: 133px;
+    width: 80vh;
+    padding: 3px;
+    margin: 3px;
+    border: 2px solid black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .box1{
+    height: 100px;
+    background: red;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid black;
+    box-sizing: border-box;
+
+}
+.box2{
+  height: 100px;
+  /* background: aqua; */
+  /* margin: 10px;
+    font-family: "PT Serif", serif;
+
+} */
+/* .box{
+    border: 2px solid black;
+    width: 100vw;
+
+    background-color: aqua;
+    box-sizing: border-box;
+} */ */
+.container{
+    border: 2px solid black;
+    width: 80vw;
+    height: 80vh;
+    background-color: aqua;
+    margin: 23px auto;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+.container p{
+ font-size: 2em;
+}
+.boxdisplay{
+    border: 1px solid blueviolet;
+    display:inline-block;
+    padding: 30px;
+    margin: 30px;
+}
+.inline1{
+    border: 1px solid red;
+    
+}
+.inline2{
+    border: 1px solid red;
+
+}
+.boxoverflow{
+    border: 1px solid black;
+    width: 40vh;
+    height: 10vh;
+    /* overflow: scroll; */
+    overflow: auto;
+    white-space: nowrap;
+    /* // white space: text koniche mt philao */
+    text-overflow:none ;
+}
